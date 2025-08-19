@@ -1,4 +1,7 @@
-﻿# E-Commerce Analytics Assistant
+## Demo Video
+🎥 [Watch the Demo](https://drive.google.com/file/d/1OHhZsKVmM3PDVwnHWDaWOOV-wGqgjGXq/view?usp=sharing)
+ 
+ # E-Commerce Analytics Assistant
 
 A comprehensive Python application that leverages AI to extract, analyze, and manage data from bill images and receipts. Built with Streamlit for an intuitive web interface and OpenAI's GPT models for intelligent data processing.
 
